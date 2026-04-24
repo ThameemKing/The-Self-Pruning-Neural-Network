@@ -1,0 +1,56 @@
+# Data (too large for GitHub)
+data/
+*.tar.gz
+cifar-10-batches-py/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.Python
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.project
+.pydevproject
+
+# OS
+.DS_Store
+Thumbs.db
+*.log
+
+# Models & Checkpoints
+*.pth
+*.pt
+checkpoints/
+models/
+
+# Cache
+.pytest_cache/
+*.cache
+.mypy_cache/
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# Byte-compiled
+*.so
+*.egg
+*.egg-info/
+
+# Distribution
+build/
+dist/
+
+# Testing
+.coverage
+htmlcov/

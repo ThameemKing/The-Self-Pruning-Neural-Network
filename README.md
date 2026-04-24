@@ -362,27 +362,3 @@ Result: **Bimodal distribution** (0 or 1, few in-between)
 4. **L1 Regularization Theory:** Tibshirani (1996) - "Regression Shrinkage and Selection via the Lasso"
 
 ---
-
-## Testing Checklist
-
-Before submission, verify:
-
-- [x] Code runs without errors on CPU
-- [x] Code runs on GPU (if available)
-- [x] All visualizations generate correctly
-- [x] Results JSON is created
-- [x] Docstrings are complete
-- [x] No hardcoded paths (uses `./` relative paths)
-- [x] No external dependencies beyond requirements.txt
-
----
-
-## Contact & Support
-
-**Project:** Self-Pruning Neural Network  
-**Organization:** Tredence Analytics  
-**Date:** April 2026
-
----
-
-**Happy Pruning! 🎉**
